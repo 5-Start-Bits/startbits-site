@@ -25,7 +25,15 @@ body{margin:0;font:17px/1.55 var(--body);overflow-x:clip}
 h1,h2{font-family:var(--disp);font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
 a{color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
+</style>
+<style>/* modo incrustado (startbits.co): solo el formato vertical, sin cabecera */
+html.embed body{background:#04101d}
+html.embed .top,html.embed .after,html.embed .rec-btn,html.embed #web{display:none!important}
+html.embed .vert{display:grid!important;min-height:100vh;padding:0}
+html.embed .frame{height:100vh;border-radius:0}
+</style>
+<script>if(new URLSearchParams(location.search).has("embed")){document.documentElement.classList.add("embed");history.replaceState(null,"",location.pathname+location.search+"#vertical");}</script>
+</head><body>
 
 <style>
 .top{position:sticky;top:0;z-index:5;display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px max(4vw,16px);background:rgba(8,22,38,.82);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
