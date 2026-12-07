@@ -71,7 +71,7 @@ body.rec .top,body.rec .after{display:none}
 <main id="web" class="web">
   <section class="hero">
     <div>
-      <h1>Su nevera, a salvo de los <span>cambios de voltaje</span>.</h1>
+      <h1>Su aire acondicionado, a salvo de los <span>cambios de voltaje</span>.</h1>
       <p class="lede">StartShield desconecta el equipo en menos de 30 ms cuando el voltaje baja de 170 V o sube de 240 V, y lo vuelve a conectar 120 s después, cuando la red ya es segura.</p>
       <ul class="chips"><li>220 V ~ 60 Hz</li><li>20 A</li><li>Respuesta &lt;30 ms</li><li>Retardo 120 s</li><li>Hecho en Colombia</li></ul>
       <a class="cta" href="https://startbits.co">Conózcalo en startbits.co</a>
@@ -85,11 +85,37 @@ body.rec .top,body.rec .after{display:none}
   .pts h2{font-size:22px;margin-bottom:8px}
   .pts p{margin:0;color:var(--mute)}
   .pts ol{margin:0;padding-left:1.2em;color:var(--mute)}
+  .pts .wiring{display:block;width:100%;max-width:360px;height:auto;margin:4px 0 14px;color:var(--ink)}
   @media(max-width:760px){.pts{grid-template-columns:1fr}}
   </style>
   <section class="pts after">
-    <div><h2>Protege lo que más cuesta</h2><p>Neveras, congeladores y electrodomésticos quedan aislados de subidas y caídas de tensión que dañan el compresor.</p></div>
-    <div><h2>Instalación en 3 pasos</h2><ol><li>Conéctelo al tomacorriente de 220 V.</li><li>Conecte la nevera al protector.</li><li>Los LED indican si la salida está normal o fuera de rango.</li></ol></div>
+    <div><h2>Protege lo que más cuesta</h2><p>Aires acondicionados, neveras y demás electrodomésticos quedan aislados de las subidas y caídas de tensión que dañan compresores y tarjetas electrónicas.</p></div>
+    <div><h2>Instalación por electricista</h2><svg class="wiring" viewBox="0 0 360 160" role="img" aria-label="Esquema de conexión: las dos fases van del tablero de 220 V a la entrada de StartShield y de su salida al aire acondicionado; la tierra va directo del tablero al aire acondicionado">
+  <g fill="none" stroke-width="2.5" stroke-linecap="round">
+    <path d="M82 52H126M234 52H278" stroke="#F9A33D"/>
+    <path d="M82 72H126M234 72H278" stroke="#3DCFD7"/>
+    <path d="M43 94V118H317V94" stroke="#5BBF6A" stroke-dasharray="6 5"/>
+  </g>
+  <g font-family="IBM Plex Sans Condensed, Inter, sans-serif" text-anchor="middle">
+    <rect x="4" y="30" width="78" height="64" rx="8" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/>
+    <text x="43" y="58" font-size="13" font-weight="600" fill="currentColor">Tablero</text>
+    <text x="43" y="76" font-size="12" fill="currentColor" fill-opacity=".7">220 V</text>
+    <rect x="126" y="22" width="108" height="80" rx="10" fill="#F9A33D" fill-opacity=".12" stroke="#F9A33D" stroke-width="2"/>
+    <text x="180" y="58" font-size="14" font-weight="700" fill="currentColor">StartShield</text>
+    <text x="180" y="76" font-size="11" fill="currentColor" fill-opacity=".7">SS-2201</text>
+    <text x="140" y="16" font-size="10" font-weight="600" fill="#F9A33D">ENTRADA</text>
+    <text x="222" y="16" font-size="10" font-weight="600" fill="#F9A33D">SALIDA</text>
+    <rect x="278" y="30" width="78" height="64" rx="8" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/>
+    <text x="317" y="58" font-size="13" font-weight="600" fill="currentColor">Aire</text>
+    <text x="317" y="76" font-size="10.5" fill="currentColor" fill-opacity=".7">acondicionado</text>
+    <text x="104" y="44" font-size="10" fill="currentColor" fill-opacity=".7">F1</text>
+    <text x="104" y="90" font-size="10" fill="currentColor" fill-opacity=".7">F2</text>
+    <text x="256" y="44" font-size="10" fill="currentColor" fill-opacity=".7">F1</text>
+    <text x="256" y="90" font-size="10" fill="currentColor" fill-opacity=".7">F2</text>
+    <text x="180" y="134" font-size="10.5" font-weight="600" fill="#5BBF6A">Tierra (GND): directo del tablero al equipo</text>
+    <text x="180" y="154" font-size="11" fill="currentColor" fill-opacity=".7">Conexión por bornes · hecha por un electricista</text>
+  </g>
+</svg><ol><li>Se corta la energía del circuito en el tablero.</li><li>El electricista conecta la línea de 220 V a ENTRADA FASES y el aire acondicionado a SALIDA FASES. La tierra (GND) va directo del tablero al aire acondicionado, sin pasar por el protector.</li><li>Al restablecer la energía, los LED indican si la salida está normal o fuera de rango.</li></ol></div>
     <div><h2>Hecho en Colombia</h2><p>Diseñado y ensamblado por Codesch S.A.S. en Barranquilla.</p></div>
   </section>
 </main>
@@ -120,7 +146,7 @@ body.rec .rec-btn{display:none}
     <div class="frame">
       <div><div class="vlogo">START<b>SHIELD</b></div><div class="vsub">PROTECTOR DE VOLTAJE SS-2201</div></div>
       <div class="vstage" id="stageVert"></div>
-      <div class="cap"><p id="cap">Su nevera, a salvo de los <span>cambios de voltaje</span>.</p></div>
+      <div class="cap"><p id="cap">Su aire acondicionado, a salvo de los <span>cambios de voltaje</span>.</p></div>
       <div class="vcta"><span class="cta">startbits.co</span><small>Hecho en Colombia - Codesch S.A.S.</small></div>
     </div>
     <div style="text-align:center"><button class="rec-btn" id="recBtn" type="button">Modo grabación (pantalla completa, Esc para salir)</button></div>
@@ -2487,7 +2513,7 @@ function front(mascot){
   pills.forEach((p,i)=>{rr(x,px,by,ws[i],ph,ph/2);if(i==0){x.fillStyle=YEL;x.fill();x.fillStyle=NAVY;}else{x.strokeStyle=T.fg;x.lineWidth=4;x.stroke();x.fillStyle=T.fg;}
     x.textBaseline="middle";x.fillText(p,px+ws[i]/2,by+ph/2+3);px+=ws[i]+gap;});
   x.textBaseline="alphabetic";x.font="500 30px 'IBM Plex Sans Condensed'";x.fillStyle=T.fg;
-  x.fillText("Para neveras, congeladores y equipos de refrigeración",w/2,10.6*PX);
+  x.fillText("Para aires acondicionados y electrodomésticos",w/2,10.6*PX);
   badge(x,.85*PX,1.05*PX,.5*PX,mascot);
   return c;
 }
@@ -2501,10 +2527,10 @@ function back(){
   let y=2.75*PX;
   const head=t=>{x.font="700 28px 'IBM Plex Sans Condensed'";ls(x,"4px");x.fillStyle=T.acc;x.fillText(t,m,y);ls(x,"0px");x.fillStyle=T.fg;y+=44;};
   head("INSTALACIÓN");
-  ["Conecte el protector al tomacorriente de 220 V.","Conecte la nevera o congelador al protector.","Espere el tiempo de retardo. Los indicadores LED muestran el estado de la salida."]
+  ["Instalación por electricista. Corte la energía del circuito en el tablero.","Conecte la línea de 220 V a ENTRADA FASES y el aire acondicionado a SALIDA FASES. La tierra va directo del tablero al equipo.","Restablezca la energía. Tras el retardo, los LED muestran el estado de la salida."]
     .forEach((t,i)=>{x.font="700 30px 'Chakra Petch'";x.fillText(String(i+1),m,y);x.font="500 30px 'IBM Plex Sans Condensed'";y=wrap(x,t,m+.45*PX,y,cw-.45*PX,38)+4;});
   y+=18;head("ESPECIFICACIONES");
-  [["Tensión nominal","220 V ~"],["Frecuencia","60 Hz"],["Corriente máxima","20 A"],["Retardo de conexión","120 s"],["Uso","Electrodomésticos y equipos de refrigeración"]].forEach(([k,v])=>{
+  [["Tensión nominal","220 V ~"],["Frecuencia","60 Hz"],["Corriente máxima","20 A"],["Retardo de conexión","120 s"],["Uso","Aires acondicionados y electrodomésticos"]].forEach(([k,v])=>{
     x.font="500 30px 'IBM Plex Sans Condensed'";x.textAlign="left";x.fillText(k,m,y);x.font="600 30px 'IBM Plex Sans Condensed'";x.textAlign="right";x.fillText(v,w-m,y);x.textAlign="left";
     x.fillStyle=T.rule;x.fillRect(m,y+12,cw,2);x.fillStyle=T.fg;y+=46;});
   y+=18;head("ADVERTENCIAS");x.font="500 28px 'IBM Plex Sans Condensed'";
@@ -2528,7 +2554,7 @@ function side(mascot,right){
   if(!right) badge(x,w/2,1.3*PX,.8*PX,mascot);
   x.save();x.translate(w/2,h/2+(right?0:.6*PX));x.rotate(-Math.PI/2);x.fillStyle=T.fg;x.textAlign="center";x.textBaseline="middle";
   if(right){x.font="600 34px 'IBM Plex Sans Condensed'";ls(x,"5px");x.fillText("220 V ~ 60 Hz  -  SS-2201",0,-.6*PX);ls(x,"0px");
-    x.font="500 28px 'IBM Plex Sans Condensed'";x.fillStyle=T.acc;x.fillText("Protección para refrigeración",0,.05*PX);x.fillStyle=T.fg;x.fillText("Hecho en Colombia",0,.6*PX);}
+    x.font="500 28px 'IBM Plex Sans Condensed'";x.fillStyle=T.acc;x.fillText("Protección para aire acondicionado",0,.05*PX);x.fillStyle=T.fg;x.fillText("Hecho en Colombia",0,.6*PX);}
   else{fit(x,"STARTSHIELD",8.4*PX,110,"700 %px 'Chakra Petch'");x.fillText("STARTSHIELD",0,0);}
   x.restore();return c;
 }
@@ -2548,7 +2574,7 @@ function label(dark){
   x.lineTo(.3*k,5*k);x.arcTo(0,5*k,0,4.7*k,.3*k);x.lineTo(0,.3*k);x.arcTo(0,0,.3*k,0,.3*k);x.closePath();x.fill();
   x.fillStyle=fg;x.font="700 150px 'Chakra Petch'";x.fillText("START",.35*k,1.25*k);x.fillText("SHIELD",.35*k,2.0*k);
   x.fillStyle=YEL;x.fillRect(.35*k,2.25*k,1.6*k,10);x.fillStyle=fg;
-  x.font="600 64px 'IBM Plex Sans Condensed'";x.fillText("Protector de voltaje",.35*k,2.9*k);x.fillText("para refrigeración",.35*k,3.3*k);
+  x.font="600 64px 'IBM Plex Sans Condensed'";x.fillText("Protector de voltaje",.35*k,2.9*k);x.fillText("para aire acondicionado",.35*k,3.3*k);
   x.font="700 80px 'Chakra Petch'";x.fillText("220 V ~ 60 Hz",.35*k,4.15*k);
   x.font="500 46px 'IBM Plex Mono'";x.fillText("SS-2201",.35*k,4.65*k);x.textAlign="right";x.fillText("SN 0001",6.5*k,4.65*k);
   return c;
@@ -2556,10 +2582,10 @@ function label(dark){
 
 
 const CAPS=[
-  'Su nevera, a salvo de los <span>cambios de voltaje</span>.',
+  'Su aire acondicionado, a salvo de los <span>cambios de voltaje</span>.',
   'Corta en <span>menos de 30 ms</span> si el voltaje sale de rango.',
   'Reconecta tras <span>120 s</span>, cuando la red es segura.',
-  '<span>220 V</span> - 20 A - para neveras y electrodomésticos.',
+  '<span>220 V</span> - 20 A - para aire acondicionado.',
   'Diseñado y hecho en <span>Colombia</span>.'
 ];
 async function start(){
